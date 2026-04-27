@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>The Maldives Honeymoon Retreat - Package Details</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            background-color: #fafafa;
+        }
+
+        /* Navbar Styling to match image */
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 28px;
+            color: #000 !important;
+        }
+        .nav-link {
+            color: #555 !important;
+            font-weight: 500;
+            margin: 0 10px;
+        }
+        .btn-outline-dark {
+            border-radius: 20px;
+            padding: 5px 20px;
+        }
+        .btn-dark {
+            border-radius: 20px;
+            padding: 5px 20px;
+            background-color: #111;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: none;
+            padding-left: 0;
+            font-size: 12px;
+            color: #777;
+        }
+
+        /* Hero Section */
+        .hero-image-container {
+            position: relative;
+            margin-bottom: 80px;
+        }
+        .hero-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+        .hero-card {
+            position: absolute;
+            bottom: -40px;
+            left: 5%;
+            width: 90%;
+            background: #fff;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .badge-rating {
+            color: #f39c12;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* Typography */
+        h2 { font-weight: 700; margin-top: 30px; margin-bottom: 20px;}
+        p { color: #666; line-height: 1.7; font-size: 15px; }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        /* Checkmarks List */
+        .included-list li {
+            margin-bottom: 15px;
+            font-size: 15px;
+            color: #555;
+        }
+        .included-list i {
+            color: #00a8ff;
+            margin-right: 10px;
+            font-size: 18px;
+        }
+
+        /* Accordion (Itinerary) */
+        .accordion .card {
+            border: 1px solid #eee;
+            border-radius: 10px !important;
+            margin-bottom: 10px;
+            box-shadow: none;
+        }
+        .accordion .card-header {
+            background: #fff;
+            border-bottom: none;
+            border-radius: 10px !important;
+            padding: 0;
+        }
+        .btn-link {
+            color: #222;
+            font-weight: 600;
+            text-decoration: none !important;
+            width: 100%;
+            text-align: left;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .btn-link:after {
+            content: "\f107"; /* FontAwesome down arrow */
+            font-family: "FontAwesome";
+        }
+        .btn-link[aria-expanded="true"]:after {
+            content: "\f106"; /* FontAwesome up arrow */
+        }
+
+        /* Booking Sidebar */
+        .booking-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            border: none;
+            position: sticky;
+            top: 20px;
+        }
+        .price-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #111;
+        }
+        .price-subtitle { font-size: 13px; color: #777; font-weight: 400; }
+        .form-control {
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            padding: 10px 15px;
+            height: auto;
+        }
+        label { font-weight: 600; font-size: 14px; margin-top: 15px;}
+        .total-price {
+            font-size: 20px;
+            font-weight: 700;
+        }
+        .btn-book {
+            background-color: #0a141d;
+            color: #fff;
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+        .btn-book:hover {
+            background-color: #000;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white py-3">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Zeluna</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="fa fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="destination.html">Packages</a></li>
+                  
+                </ul>
+            </div>
+        
+            
+        </div>
+    </nav>
+
+    <div class="container bg-white p-4" style="border-radius: 20px; margin-top: 20px;">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html" class="text-muted">Home</a></li>
+                <li class="breadcrumb-item"><a href="#" class="text-muted">Tour Packages</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Hirikatiya</li>
+            </ol>
+        </nav>
+
+        <div class="hero-image-container">
+            <img src="images/h3.webp" alt="Maldives" class="hero-image">
+            
+            <div class="hero-card d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="badge-rating mr-3">5D/4N <i class="fa fa-star ml-1"></i> 4.5</span>
+                    <h1 class="font-weight-bold mt-2" style="font-size: 32px;">The Hiriketiya Surf & Wellness Retreat</h1>
+                    <p class="mb-0 mt-2 text-muted">Secure a boutique jungle villa just steps from the golden sands of Hiriketiya Bay. Includes daily guided surf sessions, unlimited open-air yoga classes, and a complimentary beachfront seafood dinner.</p>
+                </div>
+                <div>
+                    <button class="btn btn-dark" style="border-radius: 10px;"><i class="fa fa-share mr-2"></i> Share</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="row pt-4">
+            <div class="col-lg-8 pr-lg-5">
+                
+                <h2>Overview</h2>
+                <p>The Hiriketiya Escape is a bespoke retreat crafted for the perfect balance of adventure and laid-back relaxation. Forget complicated planning; this package includes every necessity, from coastal transfers to curated culinary experiences. Ze'una's commitment is to intentional travel: we partner exclusively with eco-conscious guesthouses that uphold the highest standards of local sustainability and community respect, ensuring your barefoot getaway contributes positively to Sri Lanka's beautiful southern coast.</p>
+
+                <h2>Gallery</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <img src="images/h1.jpeg" class="gallery-img" alt="Gallery 1">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="images/h2.jpeg" class="gallery-img" alt="Gallery 2">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="images/h22.jpg" class="gallery-img" alt="Gallery 3">
+                    </div>
+                </div>
+
+                <h2>What's Included In Your Tour Plan</h2>
+                <ul class="list-unstyled included-list mt-3">
+                    <li><i class="fa fa-check-circle"></i> 4 Nights in a Boutique Jungle Villa just steps from the bay.</li>
+                    <li><i class="fa fa-check-circle"></i> Private Round-Trip Transfers from Bandaranaike International Airport (CMB).</li>
+                    <li><i class="fa fa-check-circle"></i> Daily Tropical Breakfast & Welcome Dinner featuring fresh local cuisine.</li>
+                    <li><i class="fa fa-check-circle"></i> Complimentary Guided Surf Lesson (or unlimited board rentals for experienced surfers).</li>
+                    <li><i class="fa fa-check-circle"></i> 660-Minute Traditional Ayurvedic Massage for two.</li>
+                    <li><i class="fa fa-check-circle"></i> Unlimited Access to daily open-air yoga shala classes.</li>
+                    <li><i class="fa fa-check-circle"></i> 24/7 Ze'una Support and On-Site Local Host assistance.</li>
+                </ul>
+
+                <h2 class="mt-5 mb-4">Itinerary</h2>
+                <div class="accordion" id="itineraryAccordion">
+                    
+                    <div class="card">
+                        <div class="card-header" id="headingOne">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false">
+                                Day 1: Arrival & Immersion
+                            </button>
+                        </div>
+                        <div id="collapseOne" class="collapse" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                                Arrive at Colombo International Airport where your private driver will greet you. Enjoy a scenic coastal drive down south to your boutique jungle villa. Spend the afternoon settling in, walking the horseshoe bay, and enjoying a beachfront welcome dinner.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header" id="headingTwo">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false">
+                                Day 2: Catch the Waves
+                            </button>
+                        </div>
+                        <div id="collapseTwo" class="collapse" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                                Hit the water for a morning surf session with local instructors, tailored to your skill level. Spend the rest of the afternoon relaxing on the golden sand and grabbing a fresh smoothie bowl from a trendy seaside cafe.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header" id="headingThree">
+                            <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="true">
+                                Day 3: Wellness & Sunset
+                            </button>
+                        </div>
+                        <div id="collapseThree" class="collapse show" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                                Start your morning with a rejuvenating drop-in yoga class surrounded by the sounds of the jungle. Later, take a short tuk-tuk ride to explore the nearby town of Dikwella, wrapping up your day with your traditional Ayurvedic spa treatment.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header" id="headingFour">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false">
+                                Day 4: Secret Beaches & Sunset
+                            </button>
+                        </div>
+                        <div id="collapseFour" class="collapse" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                                Embark on a beach-hopping adventure to nearby hidden gems like Silent Beach. Enjoy pristine, quiet swimming conditions, and finish your evening watching the sunset over the Indian Ocean with a fresh coconut in hand.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header" id="headingFive">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false">
+                                Day 5: Departure
+                            </button>
+                        </div>
+                        <div id="collapseFive" class="collapse" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                               Enjoy one last tropical breakfast and a quick morning dip in the bay before your private, air-conditioned transfer takes you back to the airport for your flight home.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 mt-5 mt-lg-0">
+                <div class="card booking-card">
+                    <div class="mb-4">
+                        <span class="price-title">$1200.00</span> <span class="price-subtitle">/Person</span>
+                    </div>
+
+                    <form>
+                        <label>Check In</label>
+                        <input type="date" class="form-control" value="2025-11-16">
+
+                        <label>Check Out</label>
+                        <input type="date" class="form-control" value="2025-11-24">
+
+                        <label>Guest</label>
+                        <select class="form-control">
+                            <option>1</option>
+                            <option>2</option>
+                            <option selected>3</option>
+                            <option>4</option>
+                            <option>5+</option>
+                        </select>
+
+                        <div class="d-flex justify-content-between align-items-center mt-4 pt-3 border-top">
+                            <span style="font-weight: 500;">Total</span>
+                            <span class="total-price">$8697.00</span>
+                        </div>
+
+                        <a href="https://wa.me/94740729558?text=Hello!%20I%20would%20like%20to%20book%20The%20Hiriketiya%20Surf%20%26%20Wellness%20Retreat." class="btn btn-book d-block text-center" target="_blank">Book Now</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

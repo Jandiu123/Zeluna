@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Search Results - Pacific Travel Agency</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Arizonia&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/animate.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css">
+    <link rel="stylesheet" href="css/owl.theme.default.min.css">
+    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link rel="stylesheet" href="css/bootstrap-datepicker.css">
+    <link rel="stylesheet" href="css/jquery.timepicker.css">
+    <link rel="stylesheet" href="css/flaticon.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Pacific<span>Travel Agency</span></a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="oi oi-menu"></span> Menu
+            </button>
+
+            <div class="collapse navbar-collapse" id="ftco-nav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+                    <li class="nav-item active"><a href="destination.html" class="nav-link">Destination</a></li>
+                    <li class="nav-item"><a href="hotel.html" class="nav-link">Hotel</a></li>
+                    <li class="nav-item"><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="hero-wrap js-fullheight" style="background-image: url('images/bg_5.jpg'); height: 300px !important; min-height: 300px;">
+        <div class="overlay"></div>
+        <div class="container">
+            <div class="row no-gutters slider-text align-items-center justify-content-center" style="height: 300px;">
+                <div class="col-md-9 ftco-animate text-center pb-5 mt-5">
+                    <h1 class="mb-3 bread" style="color: white; margin-top: 50px;">Search Results</h1>
+                    <p class="breadcrumbs"><span class="mr-2"><a href="index.html">Home <i class="fa fa-chevron-right"></i></a></span> <span>Search Results <i class="fa fa-chevron-right"></i></span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="ftco-section">
+        <div class="container">
+            <div class="row justify-content-center pb-4">
+                <div class="col-md-12 heading-section text-center ftco-animate">
+                    <span class="subheading">Destination</span>
+                    <h2 class="mb-4" id="search-title">Showing results for your search</h2>
+                </div>
+            </div>
+            
+            <div class="row" id="packages-container">
+                </div>
+        </div>
+    </section>
+
+    <footer class="ftco-footer bg-bottom ftco-no-pt" style="background-image: url(images/bg_3.jpg);">
+        <div class="container">
+            <div class="row text-center pt-5">
+                <div class="col-md-12">
+                    <p>Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/bootstrap-datepicker.js"></script>
+    <script src="js/scrollax.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        // 1. A simulated "Database" of all your tour packages
+        const allPackages = [
+            {
+                title: "Hiriketiya Surf Retreat",
+                location: "Hiriketiya, Sri Lanka",
+                price: "$450/person",
+                days: "5 Days Tour",
+                image: "images/destination-1.jpg",
+                link: "package-details.html"
+            },
+            {
+                title: "Blue Beach Villa",
+                location: "Hiriketiya, Sri Lanka",
+                price: "$600/person",
+                days: "7 Days Tour",
+                image: "images/destination-2.jpg",
+                link: "package-details.html"
+            },
+            {
+                title: "Banaue Rice Terraces",
+                location: "Banaue, Ifugao, Philippines",
+                price: "$550/person",
+                days: "8 Days Tour",
+                image: "images/destination-3.jpg",
+                link: "#"
+            },
+            {
+                title: "Phuket Island Hopping",
+                location: "Phuket, Thailand",
+                price: "$800/person",
+                days: "10 Days Tour",
+                image: "images/destination-4.jpg",
+                link: "#"
+            }
+        ];
+
+        // 2. Grab what the user typed in the search bar from the URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const searchedDestination = urlParams.get('destination') ? urlParams.get('destination').toLowerCase() : '';
+        
+        // Update the title to show what they searched for
+        if(searchedDestination) {
+            document.getElementById('search-title').innerText = 'Showing results for: "' + searchedDestination + '"';
+        }
+
+        // 3. Filter the packages based on the search query
+        const filteredPackages = allPackages.filter(pkg => {
+            // Check if the location or title includes the searched word
+            return pkg.location.toLowerCase().includes(searchedDestination) || 
+                   pkg.title.toLowerCase().includes(searchedDestination);
+        });
+
+        // 4. Inject the HTML into the page
+        const container = document.getElementById('packages-container');
+
+        if (filteredPackages.length === 0) {
+            container.innerHTML = `<div class="col-12 text-center"><h4>Sorry, no packages found for your search.</h4></div>`;
+        } else {
+            let htmlContent = '';
+            filteredPackages.forEach(pkg => {
+                htmlContent += `
+                <div class="col-md-4 ftco-animate fadeInUp ftco-animated">
+                    <div class="project-wrap">
+                        <a href="${pkg.link}" class="img" style="background-image: url(${pkg.image});">
+                            <span class="price">${pkg.price}</span>
+                        </a>
+                        <div class="text p-4">
+                            <span class="days">${pkg.days}</span>
+                            <h3><a href="${pkg.link}">${pkg.title}</a></h3>
+                            <p class="location"><span class="fa fa-map-marker"></span> ${pkg.location}</p>
+                            <ul>
+                                <li><span class="flaticon-shower"></span>2</li>
+                                <li><span class="flaticon-king-size"></span>3</li>
+                                <li><span class="flaticon-sun-umbrella"></span>Near Beach</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                `;
+            });
+            container.innerHTML = htmlContent;
+        }
+    </script>
+</body>
+</html>

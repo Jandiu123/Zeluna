@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>The Maldives Honeymoon Retreat - Package Details</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            color: #333;
+            background-color: #fafafa;
+        }
+
+        /* Navbar Styling to match image */
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 28px;
+            color: #000 !important;
+        }
+        .nav-link {
+            color: #555 !important;
+            font-weight: 500;
+            margin: 0 10px;
+        }
+        .btn-outline-dark {
+            border-radius: 20px;
+            padding: 5px 20px;
+        }
+        .btn-dark {
+            border-radius: 20px;
+            padding: 5px 20px;
+            background-color: #111;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: none;
+            padding-left: 0;
+            font-size: 12px;
+            color: #777;
+        }
+
+        /* Hero Section */
+        .hero-image-container {
+            position: relative;
+            margin-bottom: 80px;
+        }
+        .hero-image {
+            width: 100%;
+            height: 400px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+        .hero-card {
+            position: absolute;
+            bottom: -40px;
+            left: 5%;
+            width: 90%;
+            background: #fff;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .badge-rating {
+            color: #f39c12;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* Typography */
+        h2 { font-weight: 700; margin-top: 30px; margin-bottom: 20px;}
+        p { color: #666; line-height: 1.7; font-size: 15px; }
+
+        /* Gallery */
+        .gallery-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 15px;
+        }
+
+        /* Checkmarks List */
+        .included-list li {
+            margin-bottom: 15px;
+            font-size: 15px;
+            color: #555;
+        }
+        .included-list i {
+            color: #00a8ff;
+            margin-right: 10px;
+            font-size: 18px;
+        }
+
+        /* Accordion (Itinerary) */
+        .accordion .card {
+            border: 1px solid #eee;
+            border-radius: 10px !important;
+            margin-bottom: 10px;
+            box-shadow: none;
+        }
+        .accordion .card-header {
+            background: #fff;
+            border-bottom: none;
+            border-radius: 10px !important;
+            padding: 0;
+        }
+        .btn-link {
+            color: #222;
+            font-weight: 600;
+            text-decoration: none !important;
+            width: 100%;
+            text-align: left;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .btn-link:after {
+            content: "\f107"; /* FontAwesome down arrow */
+            font-family: "FontAwesome";
+        }
+        .btn-link[aria-expanded="true"]:after {
+            content: "\f106"; /* FontAwesome up arrow */
+        }
+
+        /* Booking Sidebar */
+        .booking-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 30px;
+            border: none;
+            position: sticky;
+            top: 20px;
+        }
+        .price-title {
+            font-size: 24px;
+            font-weight: 700;
+            color: #111;
+        }
+        .price-subtitle { font-size: 13px; color: #777; font-weight: 400; }
+        .form-control {
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            padding: 10px 15px;
+            height: auto;
+        }
+        label { font-weight: 600; font-size: 14px; margin-top: 15px;}
+        .total-price {
+            font-size: 20px;
+            font-weight: 700;
+        }
+        .btn-book {
+            background-color: #0a141d;
+            color: #fff;
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            font-weight: 600;
+            margin-top: 20px;
+        }
+        .btn-book:hover {
+            background-color: #000;
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-white py-3">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">Zeluna</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="fa fa-bars"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="destination.html">Packages</a></li>
+                  
+                </ul>
+            </div>
+        
+            
+        </div>
+    </nav>
+
+    <div class="container bg-white p-4" style="border-radius: 20px; margin-top: 20px;">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="index.html" class="text-muted">Home</a></li>
+                <li class="breadcrumb-item"><a href="#" class="text-muted">Tour Packages</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Sigiriya</li>
+            </ol>
+        </nav>
+
+        <div class="hero-image-container">
+            <img src="images/sigiriya 3.jpeg" alt="Maldives" class="hero-image">
+            
+            <div class="hero-card d-flex justify-content-between align-items-center">
+                <div>
+                    <span class="badge-rating mr-3">5D/4N <i class="fa fa-star ml-1"></i> 4.5</span>
+                    <h1 class="font-weight-bold mt-2" style="font-size: 32px;">The Sigiriya Heritage & Jungle Retreat</h1>
+                    <p class="mb-0 mt-2 text-muted">Secure a boutique luxury villa nestled within the lush canopy of the Cultural Triangle. Includes exclusive early-morning guided ascents of the Lion Rock, sunset excursions to ancient viewpoints, and a private starlit dinner under the Sri Lankan sky.</p>
+                </div>
+                <div>
+                    <button class="btn btn-dark" style="border-radius: 10px;"><i class="fa fa-share mr-2"></i> Share</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="row pt-4">
+            <div class="col-lg-8 pr-lg-5">
+                
+                <h2>Overview</h2>
+                <p>The Sigiriya Retreat is a bespoke journey crafted for the perfect balance of historical adventure and refined relaxation. Forget complicated logistics; this package includes every necessity, from seamless luxury transfers to expert-led explorations of the island's most majestic ancient kingdom.
+
+Szeluna’s commitment is to intentional travel: we partner exclusively with eco-conscious properties and local heritage guides who uphold the highest standards of cultural preservation and community empowerment, ensuring your historical getaway contributes positively to the legacy of Sri Lanka’s breathtaking Cultural Triangle.</p>
+
+                <h2>Gallery</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <img src="images/sigiriya 3.jpeg" class="gallery-img" alt="Gallery 1">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="images/sigiriya-rock.jpg" class="gallery-img" alt="Gallery 2">
+                    </div>
+                    <div class="col-md-4">
+                        <img src="images/Sigiriya-Main.jpg" class="gallery-img" alt="Gallery 3">
+                    </div>
+                </div>
+
+                <h2>What's Included In Your Tour Plan</h2>
+                <ul class="list-unstyled included-list mt-3">
+                    <li><i class="fa fa-check-circle"></i> 4 Nights in a Boutique Eco-Villa nestled within the lush canopy of the Cultural Triangle.</li>
+                    <li><i class="fa fa-check-circle"></i> Private Round-Trip Transfers from Bandaranaike International Airport (CMB) or your previous hotel.</li>
+                    <li><i class="fa fa-check-circle"></i> Authentic Culinary Experience: Daily tropical breakfasts, lunches, and curated heritage dinners.</li>
+                    <li><i class="fa fa-check-circle"></i> Private Guided Ascents of the ancient Sigiriya Lion Rock and the panoramic Pidurangala Rock.</li>
+                    <li><i class="fa fa-check-circle"></i> Half-Day Elephant Safari in nearby Minneriya or Kaudulla National Park.</li>
+                    <li><i class="fa fa-check-circle"></i> Cultural Excursions including a traditional village cooking masterclass and a visit to the Dambulla Cave Temple</li>
+                    <li><i class="fa fa-check-circle"></i> 24/7 Szeluna Support and on-site local expert guide assistance.</li>
+                </ul>
+
+                <h2 class="mt-5 mb-4">Itinerary</h2>
+                <div class="accordion" id="itineraryAccordion">
+                    
+                    <div class="card">
+                        <div class="card-header" id="headingOne">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseOne" aria-expanded="false">
+                                Day 1: Arrival & Immersion
+                            </button>
+                        </div>
+                        <div id="collapseOne" class="collapse" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                                Arrive at Colombo International Airport (or your coastal hotel) where your private driver will greet you. Enjoy a scenic journey into the heart of the Cultural Triangle. Spend the afternoon settling into your luxury jungle villa, taking in the serene surroundings, and enjoying an authentic Sri Lankan welcome dinner.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header" id="headingTwo">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseTwo" aria-expanded="false">
+                                Day 2: Into the Leopard's Lair
+                            </button>
+                        </div>
+                        <div id="collapseTwo" class="collapse" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                                Beat the heat with an early dawn ascent of the majestic Sigiriya Rock Fortress. Explore ancient water gardens, mirror walls, and royal ruins with your expert guide. Return to the villa for a refreshing dip in the pool during the midday sun. In the late afternoon, enjoy a short, scenic hike up Pidurangala Rock to watch the sunset illuminate Sigiriya from afar.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header" id="headingThree">
+                            <button class="btn btn-link" type="button" data-toggle="collapse" data-target="#collapseThree" aria-expanded="true">
+                                Day 3: Wilderness & Wellness
+                            </button>
+                        </div>
+                        <div id="collapseThree" class="collapse show" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                                Step back in time with a morning cycling or walking tour through the ancient ruined city of Polonnaruwa, exploring magnificent stupas and royal palaces. In the afternoon, switch gears and hop into a 4x4 jeep for a wildlife safari in Minneriya or Kaudulla National Park, famous for its breathtaking gatherings of wild elephants.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header" id="headingFour">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFour" aria-expanded="false">
+                                Day 4: Ancient Ruins & Sundowners
+                            </button>
+                        </div>
+                        <div id="collapseFour" class="collapse" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                                Start the day with a visit to the awe-inspiring Dambulla Cave Temple, a UNESCO World Heritage site filled with ancient statues and vibrant frescoes. Afterward, immerse yourself in local culture with a private, hands-on Sri Lankan village cooking experience. Spend your final evening enjoying a restorative spa treatment and a private farewell dinner under the stars.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header" id="headingFive">
+                            <button class="btn btn-link collapsed" type="button" data-toggle="collapse" data-target="#collapseFive" aria-expanded="false">
+                                Day 5: Departure
+                            </button>
+                        </div>
+                        <div id="collapseFive" class="collapse" data-parent="#itineraryAccordion">
+                            <div class="card-body text-muted">
+                               Wake up to the sounds of tropical birds and enjoy one last tranquil breakfast overlooking the jungle canopy. Pack your bags, say goodbye to your villa hosts, and meet your driver for your comfortable, air-conditioned transfer back to the airport or onward to your next Sri Lankan destination.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-4 mt-5 mt-lg-0">
+                <div class="card booking-card">
+                    <div class="mb-4">
+                        <span class="price-title">$1200.00</span> <span class="price-subtitle">/Person</span>
+                    </div>
+
+                    <form>
+                        <label>Check In</label>
+                        <input type="date" class="form-control" value="2025-11-16">
+
+                        <label>Check Out</label>
+                        <input type="date" class="form-control" value="2025-11-24">
+
+                        <label>Guest</label>
+                        <select class="form-control">
+                            <option>1</option>
+                            <option>2</option>
+                            <option selected>3</option>
+                            <option>4</option>
+                            <option>5+</option>
+                        </select>
+
+                        <div class="d-flex justify-content-between align-items-center mt-4 pt-3 border-top">
+                            <span style="font-weight: 500;">Total</span>
+                            <span class="total-price">$8697.00</span>
+                        </div>
+
+                        <a href="https://wa.me/94740729558?text=Hello!%20I%20would%20like%20to%20book%20The%20Hiriketiya%20Surf%20%26%20Wellness%20Retreat." class="btn btn-book d-block text-center" target="_blank">Book Now</a>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Package Details - Zeluna</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    
+    <link href="https://fonts.googleapis.com/css?family=Poppins:300,400,500,600,700,800,900" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .bromo-header h1 { font-weight: 700; color: #000000; font-size: 2.5rem; line-height: 1.2; }
+        .bromo-header h1 span { color: #999; font-weight: 400; } 
+        .review-box img { width: 50px; height: 50px; border-radius: 50%; margin-right: 15px; object-fit: cover;}
+        .review-name { font-weight: 600; margin-bottom: 0; line-height: 1; }
+        .review-loc { font-size: 12px; color: #888; }
+        
+        .tag-pill { border: 1px solid #ddd; border-radius: 25px; padding: 6px 15px; font-size: 13px; display: inline-block; margin: 4px 4px 4px 0; color: #444; font-weight: 500; }
+        
+        .main-img-card { position: relative; border-radius: 25px; overflow: hidden; height: 300px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);}
+        .main-img-card img { width: 100%; height: 100%; object-fit: cover; }
+        .main-img-caption { position: absolute; bottom: 30px; left: 30px; color: white; }
+        .nav-arrows { position: absolute; bottom: 30px; right: 30px; }
+        .nav-arrows span { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 1px solid rgba(255,255,255,0.5); border-radius: 50%; margin-left: 10px; cursor: pointer;}
+        
+        .video-card { border-radius: 20px; overflow: hidden; position: relative; height: 200px; margin-bottom: 20px; }
+        .video-card img { width: 100%; height: 100%; object-fit: cover; }
+        .play-btn { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: white; color: black; border-radius: 50%; width: 55px; height: 55px; display: flex; align-items: center; justify-content: center; text-decoration: none; font-size: 20px; }
+        
+        .btn-outline-dark { border-radius: 30px; font-weight: 500; padding: 10px 25px; }
+
+        /* New Gallery Section CSS */
+        .gallery-img-wrap { position: relative; overflow: hidden; border-radius: 15px; cursor: pointer; height: 250px; box-shadow: 0 5px 15px rgba(0,0,0,0.08); }
+        .gallery-img-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+        .gallery-img-wrap:hover img { transform: scale(1.08); }
+        .gallery-overlay { position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.3); opacity: 0; transition: opacity 0.3s ease; }
+        .gallery-img-wrap:hover .gallery-overlay { opacity: 1; }
+
+        /* Dark Packages Section */
+        .packages-section { background-color: #1a1a1a; padding: 80px 0; border-radius: 40px 40px 0 0; }
+        .section-title-dark { color: white; font-weight: 600; font-size: 2.2rem; }
+        .section-title-dark span { color: #888; font-weight: 400; }
+        
+        /* Custom card shapes based on screenshot */
+        .pkg-card { background: #333; padding: 40px; border-radius: 50px 0 50px 0; position: relative; color: white; height: 100%; display: flex; flex-direction: column; min-height: 400px; transition: 0.3s; }
+        .pkg-card.active { background: #fff; color: #111; }
+        
+        .pkg-price { font-size: 32px; font-weight: 700; margin-bottom: 0; }
+        .pkg-price span { font-size: 14px; font-weight: 400; color: #aaa; }
+        
+        .pkg-desc { font-size: 13px; color: #aaa; margin-top: 15px; margin-bottom: auto; line-height: 1.6; }
+        .pkg-card.active .pkg-desc { color: #666; }
+        
+        .pkg-title { font-size: 24px; font-weight: 600; margin-top: 40px; margin-bottom: 30px;}
+        
+        .get-now-btn { position: absolute; bottom: 0; right: 0; background: rgba(0,0,0,0.2); padding: 15px 30px; border-radius: 30px 0 50px 0; text-align: center; color: white !important; text-decoration: none; transition: 0.3s;}
+        .pkg-card.active .get-now-btn { background: #f4f4f4; color: #111 !important; }
+        .get-now-btn i { display: block; font-size: 24px; margin-bottom: 5px; }
+        .get-now-btn span { font-size: 12px; font-weight: 500; }
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light bg-light" id="ftco-navbar" style="position: relative; background: #fff !important;">
+        <div class="container">
+            <a class="navbar-brand" style="color: #ff6a00;" href="index.html">Zeluna<span style="color:#000;"></span>Travels</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="oi oi-menu"></span> Menu
+            </button>
+            <div class="collapse navbar-collapse" id="ftco-nav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a href="index.html" class="nav-link" style="color: #000;">Home</a></li>
+                    <li class="nav-item"><a href="about.html" class="nav-link" style="color: #000;">About</a></li>
+                    <li class="nav-item active"><a href="destination.html" class="nav-link" style="color: #000;">Destination</a></li>
+                    <li class="nav-item"><a href="contact.html" class="nav-link" style="color: #000;">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 mt-4">
+        <div class="container">
+            <div class="row mb-5 bromo-header align-items-end">
+                <div class="col-lg-7">
+                    <h1>Experience the <span>Wild Heart</span><br>of the Jungle</h1>
+                </div>
+                <div class="col-lg-5 text-muted">
+                    <p class="mb-2">Raw and untamed. Where the thorny scrub meets the Indian Ocean, home to the world’s highest density of leopards, roaming elephants, and the vibrant calls of the wild.</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-3 mb-4">
+                    <h6 class="font-weight-bold mb-3">Customer Review</h6>
+                    <p class="text-muted" style="font-size: 14px;">"Our Yala safari with Szeluna was nothing short of breathtaking. From the early morning golden hour to the thrill of spotting a leopard in the brush, the expert tracking and luxury comfort made it the highlight of our Sri Lankan adventure."</p>
+                    
+                    <div class="review-box d-flex mb-4">
+                        <img src="images/person_1.jpg" alt="Reviewer">
+                        <div>
+                            <p class="review-name">Kumara Abeykoon</p>
+                            <span class="review-loc">Dubai</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-5">
+                        <span class="tag-pill"><i class="fa fa-star text-dark"></i> Rating 5.0</span>
+                        <span class="tag-pill">Premium Package</span>
+                    </div>
+
+                    <h6 class="font-weight-bold mb-3">Our tour to bromo includes:</h6>
+                    <div class="d-flex flex-wrap">
+                        <span class="tag-pill">Pick-Up and Drop-Off</span>
+                        <span class="tag-pill">Luxury 4x4 Safari Jeep</span>
+                        
+                        <span class="tag-pill">Tour Guide</span>
+                        <span class="tag-pill">Expert Wildlife Tracker</span>
+                        <span class="tag-pill">Gourmet Bush Breakfast/Lunch</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 mb-4">
+    <div class="main-img-card" style="position: relative;">
+        
+        <div class="slide" style="display: block;">
+            <img src="images/y1.jpg" alt="Mount Bromo">
+            <div class="main-img-caption">
+                <p class="mb-0" style="color: rgba(255,255,255,0.8); font-size: 14px;">Yala</p>
+                <h4 class="text-white mb-0">Yala Adventure</h4>
+            </div>
+        </div>
+
+        <div class="slide" style="display: none;">
+            <img src="images/y2.jpg" alt="Destination 2">
+            <div class="main-img-caption">
+                <p class="mb-0" style="color: rgba(255,255,255,0.8); font-size: 14px;">Yala</p>
+                <h4 class="text-white mb-0">Yala Adventure</h4>
+            </div>
+        </div>
+
+        <div class="slide" style="display: none;">
+            <img src="images/y4.jpg" alt="Destination 2">
+            <div class="main-img-caption">
+                <p class="mb-0" style="color: rgba(255,255,255,0.8); font-size: 14px;">Yala</p>
+                <h4 class="text-white mb-0">Yala Adventure</h4>
+            </div>
+        </div>
+
+        <div class="slide" style="display: none;">
+            <img src="images/y5.jpg" alt="Destination 2">
+            <div class="main-img-caption">
+                <p class="mb-0" style="color: rgba(255,255,255,0.8); font-size: 14px;">Yala</p>
+                <h4 class="text-white mb-0">Yala Adventure</h4>
+            </div>
+        </div>
+
+        <div class="slide" style="display: none;">
+            <img src="images/y3.jpg" alt="Destination 3">
+            <div class="main-img-caption">
+                <p class="mb-0" style="color: rgba(255,255,255,0.8); font-size: 14px;">Yala</p>
+                <h4 class="text-white mb-0">Yala Adventure</h4>
+            </div>
+        </div>
+
+      
+
+        <div class="nav-arrows">
+            <span id="prev-arrow" style="cursor: pointer;"><i class="fa fa-arrow-left"></i></span>
+            <span id="next-arrow" style="cursor: pointer;"><i class="fa fa-arrow-right"></i></span>
+        </div>
+        
+    </div>
+</div>
+
+                <div class="col-lg-3 mb-4">
+                    <div class="video-card">
+                        <img src="images/destination-2.jpg" alt="Video Highlight">
+                        <a href="#" class="play-btn"><i class="fa fa-play pl-1"></i></a>
+                    </div>
+                    <h5 class="font-weight-bold">Video Highlights</h5>
+                    <p class="text-muted" style="font-size: 14px;">Experience the untamed beauty of Yala National Park—from majestic leopard sightings to the sanctuary's diverse birdlife.</p>
+                    <a href="#gallery-section" class="btn btn-outline-dark w-100 d-flex justify-content-between align-items-center mt-4">
+                        View All Documentation
+                        <i class="fa fa-play-circle" style="font-size: 24px;"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery-section" class="py-5 bg-light">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-md-12 text-center">
+                    <h2 class="font-weight-bold" style="font-size: 2rem;">Visual Documentation</h2>
+                    <p class="text-muted">A glimpse into the stunning photography and videography included in our packages.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-img-wrap">
+                        <img src="images/y1.jpg" alt="Gallery Photo 1">
+                        <div class="gallery-overlay d-flex align-items-center justify-content-center">
+                            <i class="fa fa-camera text-white fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-img-wrap">
+                        <img src="images/y2.jpg" alt="Gallery Video 1">
+                        <div class="gallery-overlay d-flex align-items-center justify-content-center">
+                            <i class="fa fa-play-circle text-white fa-3x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-img-wrap">
+                        <img src="images/y3.jpg" alt="Gallery Photo 2">
+                        <div class="gallery-overlay d-flex align-items-center justify-content-center">
+                            <i class="fa fa-camera text-white fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-img-wrap">
+                        <img src="images/y4.jpg" alt="Gallery Photo 3">
+                        <div class="gallery-overlay d-flex align-items-center justify-content-center">
+                            <i class="fa fa-camera text-white fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-img-wrap">
+                        <img src="images/y5.jpg" alt="Gallery Video 2">
+                        <div class="gallery-overlay d-flex align-items-center justify-content-center">
+                            <i class="fa fa-play-circle text-white fa-3x"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="gallery-img-wrap">
+                        <img src="images/y6.jpg.webp" alt="Gallery Photo 4">
+                        <div class="gallery-overlay d-flex align-items-center justify-content-center">
+                            <i class="fa fa-camera text-white fa-2x"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mt-3">
+                <div class="col-md-12 text-center">
+                    <a href="#" class="btn btn-dark rounded-pill px-5 py-3 font-weight-bold shadow-sm">Load More Media</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="packages-section">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="badge badge-light px-3 py-2 rounded-pill mb-3">Our Packages</span>
+            <h2 class="section-title-dark mx-auto" style="max-width: 600px;">Choose Your Perfect <span>Package</span> For Memorable Hiriketiya Escape.</h2>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-4 mb-4">
+                <div class="pkg-card active">
+                    <div class="d-flex justify-content-between">
+                        <h3 class="pkg-price">$660<br><span>/Person</span></h3>
+                        <p class="pkg-desc pl-3">Calling all thrill-seekers: venture into the heart of Yala. Experience dawn patrols through leopard territory and spectacular wildlife sightings across the rugged plains of the southern wild</p>
+                    </div>
+                    <h4 class="pkg-title">Adventure<br>Track</h4>
+                    <a href="package-details yala.html" class="get-now-btn">
+                        <i class="fa fa-arrow-right"></i>
+                        <span>Get Now</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <footer class="ftco-footer bg-bottom ftco-no-pt" style="background-color: #1a1a1a;">
+        <div class="container pt-5">
+            <div class="row text-center text-white pb-3">
+                <div class="col-md-12">
+                    <p>Copyright &copy; All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function() {
+        // Select all the slides and the arrows
+        const slides = document.querySelectorAll(".main-img-card .slide");
+        const prevArrow = document.getElementById("prev-arrow");
+        const nextArrow = document.getElementById("next-arrow");
+        
+        let currentIndex = 0; // Starts at the first image
+
+        // Function to update the visible slide
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                // Show the current slide, hide the rest
+                if (i === index) {
+                    slide.style.display = "block";
+                } else {
+                    slide.style.display = "none";
+                }
+            });
+        }
+
+        // Click event for the left arrow
+        prevArrow.addEventListener("click", () => {
+            // Go to the previous slide, or loop to the end if at the beginning
+            currentIndex = (currentIndex === 0) ? slides.length - 1 : currentIndex - 1;
+            showSlide(currentIndex);
+        });
+
+        // Click event for the right arrow
+        nextArrow.addEventListener("click", () => {
+            // Go to the next slide, or loop to the beginning if at the end
+            currentIndex = (currentIndex === slides.length - 1) ? 0 : currentIndex + 1;
+            showSlide(currentIndex);
+        });
+    });
+</script>
+</body>
+</html>
